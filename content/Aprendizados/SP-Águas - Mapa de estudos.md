@@ -189,27 +189,27 @@ tags:
 [R18]: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
 [R19]: https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia_orientativo_tratamento_de_dados_pessoais_pelo_poder_publico
 
-| ID | Referência |
-| --- | --- |
-| R01 | [ENAP — Escola Virtual de Governo][R01]. Buscar conteúdos sobre evidências, problemas públicos, integridade e governo digital. |
-| R02 | IPEA; CASA CIVIL (2018). [Avaliação de políticas públicas: guia prático de análise ex ante, v. 1][R02]. Seções sobre diagnóstico do problema e desenho da política. |
-| R03 | KNAFLIC, Cole Nussbaumer. *Storytelling com Dados*. [Materiais complementares da autora][R03]. Consulta seletiva. |
-| R04 | BUSSAB, W. O.; MORETTIN, P. A. [Estatística Básica][R04], 10ª ed., 2023. Seções sobre análise descritiva. |
-| R05 | KAHNEMAN, Daniel. *Rápido e devagar: duas formas de pensar*. Consulta seletiva sobre vieses. |
-| R06 | COPI, Irving M. *Introdução à lógica*. Seções sobre argumento, validade, dedução, indução e falácias; complementar com questões de concurso. |
-| R07 | [Lei Federal 9.433/1997 — Política Nacional de Recursos Hídricos][R07]. |
-| R08 | [Lei Estadual 7.663/1991 — Política Paulista de Recursos Hídricos][R08]. |
-| R09 | [LC Estadual 1.413/2024 — Regime jurídico das agências e transformação do DAEE em SP-Águas][R09]. |
-| R10 | [Decreto Estadual 69.339/2025 — Regulamentação das agências][R10]. |
-| R11 | [ANA — Política Nacional de Recursos Hídricos][R11]; [capacitação ANA](https://www.gov.br/ana/pt-br/acesso-a-informacao/acoes-e-programas/cursos-e-capacitacao). |
+| ID  | Referência                                                                                                                                                                                        |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| R01 | [ENAP — Escola Virtual de Governo][R01]. Buscar conteúdos sobre evidências, problemas públicos, integridade e governo digital.                                                                    |
+| R02 | IPEA; CASA CIVIL (2018). [Avaliação de políticas públicas: guia prático de análise ex ante, v. 1][R02]. Seções sobre diagnóstico do problema e desenho da política.                               |
+| R03 | KNAFLIC, Cole Nussbaumer. *Storytelling com Dados*. [Materiais complementares da autora][R03]. Consulta seletiva.                                                                                 |
+| R04 | BUSSAB, W. O.; MORETTIN, P. A. [Estatística Básica][R04], 10ª ed., 2023. Seções sobre análise descritiva.                                                                                         |
+| R05 | KAHNEMAN, Daniel. *Rápido e devagar: duas formas de pensar*. Consulta seletiva sobre vieses.                                                                                                      |
+| R06 | COPI, Irving M. *Introdução à lógica*. Seções sobre argumento, validade, dedução, indução e falácias; complementar com questões de concurso.                                                      |
+| R07 | [Lei Federal 9.433/1997 — Política Nacional de Recursos Hídricos][R07].                                                                                                                           |
+| R08 | [Lei Estadual 7.663/1991 — Política Paulista de Recursos Hídricos][R08].                                                                                                                          |
+| R09 | [LC Estadual 1.413/2024 — Regime jurídico das agências e transformação do DAEE em SP-Águas][R09].                                                                                                 |
+| R10 | [Decreto Estadual 69.339/2025 — Regulamentação das agências][R10].                                                                                                                                |
+| R11 | [ANA — Política Nacional de Recursos Hídricos][R11]; [capacitação ANA](https://www.gov.br/ana/pt-br/acesso-a-informacao/acoes-e-programas/cursos-e-capacitacao).                                  |
 | R12 | [SIGRH — Sistema de Gerenciamento de Recursos Hídricos de SP][R12]; [Capacita-SIGRH](https://www.sigrh.sp.gov.br/corhi/capacita). Consultar instrumentos de gestão, outorga e cobrança estaduais. |
-| R13 | [Constituição Federal de 1988][R13]. |
-| R14 | DI PIETRO, Maria Sylvia Zanella. [Direito Administrativo][R14], 39ª ed., 2026. Alternativa: ALEXANDRINO, Marcelo; PAULO, Vicente. *Direito Administrativo Descomplicado*. |
-| R15 | [Lei Federal 12.527/2011 — Lei de Acesso à Informação][R15]. |
-| R16 | [Lei Federal 14.129/2021 — Governo Digital][R16], como complemento conceitual; considerar seu âmbito de aplicação. |
-| R17 | [CERT.br — Cartilha de Segurança para Internet][R17]. |
-| R18 | [Lei Federal 13.709/2018 — Lei Geral de Proteção de Dados][R18]. |
-| R19 | [ANPD — Guia orientativo: Tratamento de dados pessoais pelo Poder Público][R19]. |
+| R13 | [Constituição Federal de 1988][R13].                                                                                                                                                              |
+| R14 | DI PIETRO, Maria Sylvia Zanella. [Direito Administrativo][R14], 39ª ed., 2026. Alternativa: ALEXANDRINO, Marcelo; PAULO, Vicente. *Direito Administrativo Descomplicado*.                         |
+| R15 | [Lei Federal 12.527/2011 — Lei de Acesso à Informação][R15].                                                                                                                                      |
+| R16 | [Lei Federal 14.129/2021 — Governo Digital][R16], como complemento conceitual; considerar seu âmbito de aplicação.                                                                                |
+| R17 | [CERT.br — Cartilha de Segurança para Internet][R17].                                                                                                                                             |
+| R18 | [Lei Federal 13.709/2018 — Lei Geral de Proteção de Dados][R18].                                                                                                                                  |
+| R19 | [ANPD — Guia orientativo: Tratamento de dados pessoais pelo Poder Público][R19].                                                                                                                  |
 
 ### Específicos
 
