@@ -48,7 +48,7 @@ tags:
 
 ### G2 — Gestão, regulação e legislação de recursos hídricos
 
-- [ ] **G2.1 — Políticas nacional e estadual de recursos hídricos (A).**
+- [x] **G2.1 — Políticas nacional e estadual de recursos hídricos (A).**
   - Estudar: fundamentos, objetivos e diretrizes; comparação entre as duas políticas.
   - Referências: [R07] arts. 1–4; [R08] objetivos, princípios e diretrizes.
   - Notas: [[Política Nacional de Recursos Hídricos]], [[Política Estadual de Recursos Hídricos de São Paulo]].
