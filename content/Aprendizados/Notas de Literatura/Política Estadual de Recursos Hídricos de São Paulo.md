@@ -2,6 +2,8 @@
 title: Política Estadual de Recursos Hídricos de São Paulo - Lei Estadual 7.663/1991
 draft: false
 tags:
+  - recursos-hidricos
+  - legislação
 created: 2026-12-22 16:50
 modified: 2026-12-22 16:50
 ---
