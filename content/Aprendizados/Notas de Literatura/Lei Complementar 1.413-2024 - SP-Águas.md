@@ -1,0 +1,20 @@
+---
+title: Lei Complementar 1.413-2024 - SP-Águas
+draft: false
+tags:
+  - recursos-hidricos
+  - legislação
+created: 2026-12-29 11:23
+modified: 2026-12-29 11:23
+---
+# Caput
+Dispõe sobre o regime jurídico das agências reguladoras estaduais, transforma o Departamento de Águas e Energia Elétrica - DAEE em Agência de Águas do Estado de São Paulo - SP-ÁGUAS, e dá providências correlatas.
+
+# Criação e identidade jurídica
+A SP-Águas é definida como autarquia de regime especial, regida por esta lei complementar ao transformar o Departamento de Águas e Energia Elétrica do Estado de São Paulo - DAEE em Agência de Águas do Estado de São Paulo - SP-ÁGUAS (Art. 66).
+# Competências
+O Art. 67 da lei diz que compete à SP-águas fiscalizar, controlar e regular a gestão e o uso dos recursos hídricos de domínio do Estado, assim como realizar ações relativas à Política Nacional de Segurança de Barragens, naquilo que couber. Esse mesmo artigo define a SP-Águas como órgão integrante do [[Política Nacional de Recursos Hídricos#^singreh|Sistema Nacional de Gerenciamento de Recursos Hídricos - SINGREH]] e do [[Política Estadual de Recursos Hídricos de São Paulo#^sigrh|Sistema Integrado de Gerenciamento de Recursos Hídricos - SIGRH]].
+
+O Art. 68 dá as competências específicas, que devem respeitar as prerrogativas federais e municipais, assim como as atribuições reservadas aos Conselhos, Comitês e Agências de Bacia, e que são: (I) promover, controlar, fiscalizar e regular as outorgas, bem como o cadastro de seus usuários, inclusive nas hipóteses de dispensa, (II) promover a segurança hídrica no território do Estado, fiscalizando e regulando as atividades para tanto necessárias, inclusive o controle de cheias, e prestando apoio técnico, quando couber, aos Municípios, (III) desempenhar atribuições previstas no artigo 4° da [Lei n° 10.020, de 3 de julho de 1998](https://www.al.sp.gov.br/norma/6839), inclusive efetuar a cobrança por uso dos recursos hídricos, na forma fixada pela [Lei n° 12.183, de 29 de dezembro de 2005](https://www.al.sp.gov.br/norma/59744), (IV) autorizar a implantação de empreendimentos que demandem a utilização de recursos hídricos superficiais ou subterrâneos, bem como a execução de obras ou serviços que alterem seu regime, qualidade e quantidade, (V) estabelecer regras e fiscalizar as condições de operação dos reservatórios, visando a garantir os usos múltiplos dos recursos hídricos, conforme estabelecido nos atos de outorga, (VI) fiscalizar a segurança de barragens, quando o objeto for de acumulação de água, exceto para fins de aproveitamento hidrelétrico, observando a Política Nacional de Segurança de Barragens - PNSB, (VII) fornecer subsídios técnicos para orientar a elaboração dos planos de recursos hídricos das bacias hidrográficas, do Plano Estadual de Recursos Hídricos e dos relatórios de situação, em articulação com o CRH, (VIII) elaborar estudos técnicos, consolidando e disponibilizando dados e informações acerca dos registros históricos das redes de monitoramento hidrológico e hidrogeológico, com vistas à gestão dos recursos hídricos, (IX) promover ações destinadas a prevenir ou minimizar os efeitos de eventos hidrológicos críticos, em articulação com a Defesa Civil, (X) operar e manter salas de situação, sistema e redes de monitoramento hidrológico e hidrogeológico, disponibilizando as informações de interesse coletivo ou geral coletadas e (XI) diligenciar, em âmbito administrativo e judicial, para a obtenção do embargo temporário ou permanente de obras, serviços e usos ou interferências em recursos hídricos, outorgados ou não, em desacordo com as leis e os regulamentos aplicáveis.  
+
+Em Parágrafo único desse artigo, está previsto que para o desempenho das competências previstas no "caput" deste artigo, a SP-ÁGUAS contará com unidades descentralizadas, nos termos de decreto regulamentar.

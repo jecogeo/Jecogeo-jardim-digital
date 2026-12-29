@@ -52,10 +52,11 @@ tags:
   - Estudar: fundamentos, objetivos e diretrizes; comparação entre as duas políticas.
   - Referências: [R07] arts. 1–4; [R08] objetivos, princípios e diretrizes.
   - Notas: [[Política Nacional de Recursos Hídricos]], [[Política Estadual de Recursos Hídricos de São Paulo]].
-- [ ] **G2.2 — Sistemas de gestão e participação (A).**
+- [x] **G2.2 — Sistemas de gestão e participação (A).**
   - Estudar: composição e competências do SINGREH e SIGRH; conselhos, comitês, agências de bacia e órgãos gestores.
   - Referências: [R07] arts. 32–46; [R08] organização do sistema estadual; [R09] arts. 66–68; [R11].
-  - Notas: [[SINGREH]], [[SIGRH]], [[Comitês de bacias hidrográficas]].
+  - Notas: [[Política Nacional de Recursos Hídricos#Do SINGREH|SINGREH]], [[Política Estadual de Recursos Hídricos de São Paulo#Do Sistema Integrado de Gerenciamento de Recursos Hídricos - SIGRH|SIGRH]], [[Política Nacional de Recursos Hídricos#Os Comitês de Bacia|CBHs - legislação federal]], [[Política Estadual de Recursos Hídricos de São Paulo#Os Comitês de Bacia|CBHs - legislação estadual]], [[Lei Complementar 1.413-2024 - SP-Águas]].
+  - Nota permanente candidata: Articulação institucional entre SINGREH e SIGRH.
 - [ ] **G2.3 — Instrumentos de gestão hídrica (A).**
   - Estudar: finalidade e funcionamento de planos, enquadramento, outorga, cobrança pelo uso da água bruta e sistemas informacionais; distinguir outorga de cobrança.
   - Referências: [R07] arts. 5–27; [R08]; [R11]; [R12].
@@ -63,8 +64,9 @@ tags:
 - [ ] **G2.4 — Regulação e fiscalização (A).**
   - Estudar: atribuições da agência, autonomia, fiscalização, competências institucionais, indicadores e metas.
   - Referências: [R09], especialmente arts. 66–78 e disposições gerais pertinentes; [R10]; [R01].
-  - Notas: [[Agências reguladoras]], [[SP-Águas]], [[Fiscalização de recursos hídricos]].
-
+  - Notas: [[Lei Complementar 1.413-2024 - SP-Águas]].
+  - Notas permanentes candidatas: Agências reguladoras; Fiscalização de recursos hídricos.
+  
 ### G3 — Estado, direito administrativo e ética
 
 - [ ] **G3.1 — Organização administrativa e princípios constitucionais (A).**
@@ -99,13 +101,13 @@ tags:
 
 ### E1 — Monitoramento hidrometeorológico e hidrometria
 
-- [ ] **E1.1 — Redes de monitoramento (A).** Planejamento, operação e integração de redes superficiais e subterrâneas, incluindo sua densificação.
+- [x] **E1.1 — Redes de monitoramento (A).** Planejamento, operação e integração de redes superficiais e subterrâneas, incluindo sua densificação.
   - Estudar: representatividade espacial e temporal, seleção de locais, frequência amostral, estações convencionais e automáticas, distinção entre pluviometria, fluviometria e piezometria.
-  - Referências: [R20] implantação e operação; [R22]; [R23].
-  - Notas: [[Redes hidrometeorológicas]], [[Monitoramento de águas subterrâneas]].
+  -  Referências: [R20a] (prioritária); [R20] como complemento; [R22]; [R22a]; [R23]; [R23a].
+  - Notas: [[Redes hidrometeorológicas]], [[Monitoramento de águas subterrâneas]], [[Manual de Operação de Estações Hidrológicas - ANA (2025)]], [[Rede Hidrometeorológica Nacional - Resolução ANA 225-2024]].
 - [ ] **E1.2 — Hidrometria prática (A).** Métodos e instrumentos de observação de chuva, vazão, cota e umidade do solo.
   - Estudar: pluviômetro/pluviógrafo, régua e sensores de nível, molinete, ADCP, método área-velocidade, curva-chave; métodos de medição de umidade e suas limitações.
-  - Referências: [R20] medições de descarga e operação de estações; [R24] caps. 5, 7 e 13; [R21] curva-chave; [R28] para instrumentação complementar.
+  - Referências: [R20a] seções 2.3, 2.4 e 7.1.3; [R20] como complemento; [R24] caps. 5, 7 e 13; [R21] curva-chave; [R28] para instrumentação complementar.
   - Notas: [[Medição de vazão]], [[Curva-chave]], [[Medição de precipitação]], [[Umidade do solo]].
 - [ ] **E1.3 — Disponibilidade e usos da água (A).** Estimativa e regionalização de vazões, registros de captações e interferências.
   - Estudar: vazões de referência (Q95, Q7,10 e média), curva de permanência, transposição/regressão regional, balanço oferta-demanda; distinguir estimativa de disponibilidade da regra normativa de outorga.
@@ -113,7 +115,7 @@ tags:
   - Notas: [[Regionalização hidrológica]], [[Curva de permanência]], [[Vazões de referência]], [[Disponibilidade hídrica]].
 - [ ] **E1.4 — Telemetria e qualidade dos dados (A).** Transmissão remota, sensores automáticos e consistência dos registros.
   - Estudar: aquisição, armazenamento, transmissão, latência, falhas, calibração, metadados, validação e distinção entre dado bruto e consistido.
-  - Referências: [R20], [R21], [R22], [R28].
+  - Referências: [R20a] seções 2.2.2, 6.2 e 8; [R20]; [R21]; [R22]; [R28].
   - Notas: [[Telemetria hidrológica]], [[Controle de qualidade de dados hidrológicos]].
 
 ### E2 — Hidrologia, modelagem e eventos extremos
@@ -121,7 +123,8 @@ tags:
 - [ ] **E2.1 — Processos hidrológicos fundamentais (A).** Ciclo, bacias, entradas, armazenamento, fluxos e interação superfície-subsolo.
   - Estudar: balanço hídrico, características fisiográficas, precipitação, interceptação, infiltração, evapotranspiração, escoamento superficial e de base, recarga e descarga subterrâneas.
   - Referências: [R24] caps. 2–3, 5–10 e 12, com leitura seletiva; [R27].
-  - Notas: [[Ciclo hidrológico]], [[Balanço hídrico]], [[Bacia hidrográfica]], [[Infiltração]], [[Evapotranspiração]], [[Escoamento superficial]], [[Interação águas superficiais e subterrâneas]].
+  - Notas: [[Collischonn e Dornelles (2013) - Hidrologia para engenharia e ciências ambientais#O Ciclo hidrológico|Ciclo hidrológico — Collischonn e Dornelles (2013)]].
+  - Notas permanentes candidatas: Balanço hídrico; Bacia hidrográfica; Infiltração; Evapotranspiração; Escoamento superficial; Interação águas superficiais e subterrâneas.
 - [ ] **E2.2 — Modelagem chuva-vazão e propagação de cheias (A).**
   - Estudar: modelos empíricos, conceituais e fisicamente baseados; distinguir deterministicidade de estrutura conceitual (categorias podem se sobrepor); hidrograma, hidrograma unitário, calibração e propagação em rios/reservatórios.
   - Referências: [R24] caps. 10–11, 16–18; [R27] tópicos de modelagem e propagação.
@@ -214,9 +217,12 @@ tags:
 ### Específicos
 
 [R20]: https://www.ana.gov.br/arquivos/infohidrologicas/cadastro/OrientacoesParaOperacaoDeEstacoesHidrometricas-VersaoJun12.pdf
+[R20a]: https://participacao-social.ana.gov.br/api/files/Manual%20de%20Operao%20Estaes%20Hidrolgicas-1767378852163.pdf
 [R21]: https://www.ana.gov.br/arquivos/infohidrologicas/cadastro/OrientacoesParaConsistenciaDadosFluviometricos-VersaoJul12.pdf
 [R22]: https://www.gov.br/ana/pt-br/monitoramento/monitoramento
+[R22a]: https://www.gov.br/ana/pt-br/legislacao/resolucoes/resolucoes-regulatorias/2024/225
 [R23]: https://www.snirh.gov.br/hidroweb/apresentacao
+[R23a]: https://sgb.gov.br/rede-integrada-de-monitoramento-das-aguas-subterraneas-rimas
 [R24]: https://abrh.org.br/SGCv3/publicacao.php?LIVRO=254&PUB=4&TITULO=hidrologia_para_engenharias_e_ciencias_ambientais_3_edicao
 [R25]: https://rigeo.sgb.gov.br/items/0a04274f-15f3-412b-8d7b-09ae1fc84c45
 [R26]: https://www.gov.br/ana/pt-br/todos-os-documentos-do-portal/documentos-sre/coreg/manualdedrdh2013diretrizesparaestudoprognosticodequalidadedaagua.pdf/@@download/file
@@ -234,29 +240,32 @@ tags:
 [R39]: https://educacao.cemaden.gov.br/
 [R40]: https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-lanca-conjuntura-2026-com-dados-sobre-a-situacao-das-aguas-no-brasil
 
-| ID | Referência |
-| --- | --- |
-| R20 | [ANA — Orientações para Operação de Estações Hidrométricas][R20] (2012). Referência técnica; não presumir que suas prescrições antigas representem norma vigente. |
-| R21 | [ANA — Orientações para Consistência de Dados Fluviométricos][R21] (2012). |
-| R22 | [ANA — Monitoramento e Rede Hidrometeorológica Nacional][R22]. |
-| R23 | [HidroWeb — apresentação e dados da rede][R23]. |
-| R24 | COLLISCHONN, Walter; DORNELLES, Fernando. *Hidrologia para engenharias e ciências ambientais*, edição de 2021. ABRHidro. [Livro][R24] · [Sumário no catálogo da ANA](https://biblioteca.ana.gov.br/sophia_web/Acervo/Detalhe/101284). **Livro-texto principal.** |
-| R25 | NAGHETTINI, Mauro; PINTO, Éber José de Andrade. *Hidrologia estatística*. CPRM, 2007. [PDF aberto no SGB][R25]. |
-| R26 | [ANA — Manual de Estudos de Disponibilidade Hídrica para Aproveitamentos Hidrelétricos][R26]. Consultar apenas métodos de dados, consistência e estimativa aplicáveis. |
-| R27 | TUCCI, Carlos E. M. (org.). *Hidrologia: Ciência e Aplicação*. [Catálogo ANA][R27]. Complementar. |
-| R28 | Organização Meteorológica Mundial — *Guide to Hydrological Practices* (WMO-No. 168), volume I; consultar instrumentação e observações pertinentes. [Biblioteca WMO][R28]. Complementar. |
-| R29 | [ANA — Eventos críticos e salas de situação][R29]. |
-| R30 | [ANA — Monitor de Secas][R30]. |
-| R31 | CÂMARA, G.; DAVIS, C.; MONTEIRO, A. M. V. (orgs.). *Introdução à Ciência da Geoinformação*. INPE, 2001. [Texto aberto][R31]. |
-| R32 | [IBGE — SIRGAS][R32]. |
-| R33 | [GRASS GIS — r.watershed][R33]. Usar como exemplo de algoritmo de drenagem, sem investir em treinamento de software. |
-| R34 | [SGB — Programa Nacional de Hidrologia][R34], seções de alertas e mapeamento de áreas inundáveis. |
-| R35 | NOVO, E. M. L. M. *Sensoriamento remoto: princípios e aplicações*. Seções de interação eletromagnética, sensores e interpretação. |
-| R36 | [ANA — SNIRH, HidroWeb, telemetria, SAR (Sistema de Acompanhamento de Reservatórios) e HidroSat][R36]. |
-| R37 | [SP-Águas — Sala de Situação Alfredo Pisani][R37], produtos e boletins. |
-| R38 | [Deliberação CRH 287/2024 — reorganização da Sala de Situação São Paulo][R38]. |
-| R39 | [Cemaden Educação][R39], materiais conceituais sobre ameaça, vulnerabilidade e risco. |
-| R40 | [ANA — Conjuntura dos Recursos Hídricos no Brasil 2026][R40], informe anual. Leitura contextual. |
+| ID   | Referência                                                                                                                                                                                                                                                       |
+| ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| R20  | [ANA — Orientações para Operação de Estações Hidrométricas][R20] (2012). Referência técnica; não presumir que suas prescrições antigas representem norma vigente.                                                                                                |
+| R20a | [ANA — Manual de Operação de Estações Hidrológicas][R20a] (2025). Referência técnica prioritária para operação, instrumentação e monitoramento. Versão disponibilizada como material de apoio à Tomada de Subsídios nº 007/2025.                                 |
+| R21  | [ANA — Orientações para Consistência de Dados Fluviométricos][R21] (2012).                                                                                                                                                                                       |
+| R22  | [ANA — Monitoramento e Rede Hidrometeorológica Nacional][R22].                                                                                                                                                                                                   |
+| R22a | [ANA — Resolução 225/2024][R22a]. Organização, classificação, integração e planejamento da Rede Hidrometeorológica Nacional.                                                                                                                                     |
+| R23  | [HidroWeb — apresentação e dados da rede][R23].                                                                                                                                                                                                                  |
+| R23a | [SGB — Rede Integrada de Monitoramento das Águas Subterrâneas (RIMAS)][R23a]. Objetivos e operação do monitoramento hidrogeológico.                                                                                                                              |
+| R24  | COLLISCHONN, Walter; DORNELLES, Fernando. *Hidrologia para engenharias e ciências ambientais*, edição de 2021. ABRHidro. [Livro][R24] · [Sumário no catálogo da ANA](https://biblioteca.ana.gov.br/sophia_web/Acervo/Detalhe/101284). **Livro-texto principal.** |
+| R25  | NAGHETTINI, Mauro; PINTO, Éber José de Andrade. *Hidrologia estatística*. CPRM, 2007. [PDF aberto no SGB][R25].                                                                                                                                                  |
+| R26  | [ANA — Manual de Estudos de Disponibilidade Hídrica para Aproveitamentos Hidrelétricos][R26]. Consultar apenas métodos de dados, consistência e estimativa aplicáveis.                                                                                           |
+| R27  | TUCCI, Carlos E. M. (org.). *Hidrologia: Ciência e Aplicação*. [Catálogo ANA][R27]. Complementar.                                                                                                                                                                |
+| R28  | Organização Meteorológica Mundial — *Guide to Hydrological Practices* (WMO-No. 168), volume I; consultar instrumentação e observações pertinentes. [Biblioteca WMO][R28]. Complementar.                                                                          |
+| R29  | [ANA — Eventos críticos e salas de situação][R29].                                                                                                                                                                                                               |
+| R30  | [ANA — Monitor de Secas][R30].                                                                                                                                                                                                                                   |
+| R31  | CÂMARA, G.; DAVIS, C.; MONTEIRO, A. M. V. (orgs.). *Introdução à Ciência da Geoinformação*. INPE, 2001. [Texto aberto][R31].                                                                                                                                     |
+| R32  | [IBGE — SIRGAS][R32].                                                                                                                                                                                                                                            |
+| R33  | [GRASS GIS — r.watershed][R33]. Usar como exemplo de algoritmo de drenagem, sem investir em treinamento de software.                                                                                                                                             |
+| R34  | [SGB — Programa Nacional de Hidrologia][R34], seções de alertas e mapeamento de áreas inundáveis.                                                                                                                                                                |
+| R35  | NOVO, E. M. L. M. *Sensoriamento remoto: princípios e aplicações*. Seções de interação eletromagnética, sensores e interpretação.                                                                                                                                |
+| R36  | [ANA — SNIRH, HidroWeb, telemetria, SAR (Sistema de Acompanhamento de Reservatórios) e HidroSat][R36].                                                                                                                                                           |
+| R37  | [SP-Águas — Sala de Situação Alfredo Pisani][R37], produtos e boletins.                                                                                                                                                                                          |
+| R38  | [Deliberação CRH 287/2024 — reorganização da Sala de Situação São Paulo][R38].                                                                                                                                                                                   |
+| R39  | [Cemaden Educação][R39], materiais conceituais sobre ameaça, vulnerabilidade e risco.                                                                                                                                                                            |
+| R40  | [ANA — Conjuntura dos Recursos Hídricos no Brasil 2026][R40], informe anual. Leitura contextual.                                                                                                                                                                 |
 
 ## Pontos de integração entre eixos (para questões discursivas)
 
