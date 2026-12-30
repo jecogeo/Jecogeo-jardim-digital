@@ -29,14 +29,14 @@ tags:
 
 ### G1 — Pensamento analítico, quantitativo e ciência de dados
 
-- [ ] **G1.1 — Diagnóstico de problemas (B).** Identificação de causas, hipóteses e cenários no setor público.
+- [x] **G1.1 — Diagnóstico de problemas (B).** Identificação de causas, hipóteses e cenários no setor público.
   - Estudar: árvore de problemas, diagrama de Ishikawa, cinco porquês e diferença entre causa e sintoma.
   - Referências: [R01], [R02].
-  - Notas: [[Análise de causa-raiz]], [[Formulação de hipóteses]].
-- [ ] **G1.2 — Decisão baseada em evidências (C).** Avaliação crítica de dados quantitativos e qualitativos; organização de relatórios.
+  - Notas: [[Análise de causa-raiz]], [[Avaliação de políticas públicas ex ante - IPEA e Casa Civil (2018)#Diagnóstico do problema|Diagnóstico do Problema]].
+- [x] **G1.2 — Decisão baseada em evidências (C).** Avaliação crítica de dados quantitativos e qualitativos; organização de relatórios.
   - Estudar: qualidade e limitações das evidências; associação versus causalidade; adequação de indicadores e comunicação.
-  - Referências: [R01], [R03].
-  - Notas: [[Tomada de decisão baseada em evidências]], [[Indicadores de desempenho]].
+  - Referências: [R01], [R03], [R02].
+  - Notas: [[Tomada de decisão baseada em evidências]], [[Modelo lógico de políticas públicas]], [[Avaliação de políticas públicas ex ante - IPEA e Casa Civil (2018)#Indicadores|Indicadores]]
 - [ ] **G1.3 — Alfabetização de dados (C).** Extração de informação de gráficos, tabelas e matrizes; medidas e variações descritivas.
   - Estudar: média, mediana, percentuais, variação absoluta e relativa; leitura crítica dos eixos e escalas.
   - Referências: [R03], [R04].
